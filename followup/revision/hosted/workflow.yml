@@ -1,0 +1,41 @@
+name: EASE real workload pilot
+run-name: EASE real workload /${{ github.ref_name }}
+on:
+  push:
+    branches: ['ease-live/**']
+permissions:
+  contents: read
+  checks: write
+jobs:
+  workload:
+    name: workload-${{ matrix.lane }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    strategy:
+      fail-fast: ${{ startsWith(github.ref_name, 'ease-live/native-') }}
+      matrix:
+        lane: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ (matrix.lane == 0 || matrix.lane == 2 || matrix.lane == 4) && '3.10.11' || '3.11.9' }}
+      - name: Execute pinned project tests
+        run: python ease-live/worker.py ${{ matrix.lane }}
+        env:
+          PILOT_TOKEN: ${{ github.token }}
+  quota:
+    name: quota-coordinator
+    if: startsWith(github.ref_name, 'ease-live/quota-')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish verdict and draw
+        run: python3 ease-live/worker.py coordinator
+        env:
+          PILOT_TOKEN: ${{ github.token }}

@@ -1,0 +1,758 @@
+{
+  "benchmark": "11c5f1eea954a42132cfd06bf257766a7963e0fd",
+  "interpreters": [
+    "3.8.10",
+    "3.9.13",
+    "3.10.11",
+    "3.11.9"
+  ],
+  "cases": [
+    {
+      "id": "black-02",
+      "project": "black",
+      "upstream": "psf/black",
+      "buggy": "c8ca6b2b9ff3510bee12129824cebfc2fc51e5b2",
+      "fixed": "892eddacd215d685e136686b7f629ade70adca83",
+      "selectors": [
+        "tests/test_black.py::BlackTestCase::test_fmtonoff4"
+      ]
+    },
+    {
+      "id": "black-03",
+      "project": "black",
+      "upstream": "psf/black",
+      "buggy": "8126b4f6a9342290de4655e6a8a78cd288ce7daa",
+      "fixed": "7a14a37981862ef418f3cdb4a7e2375856f97529",
+      "selectors": [
+        "tests/test_black.py::BlackTestCase::test_invalid_config_return_code"
+      ]
+    },
+    {
+      "id": "black-04",
+      "project": "black",
+      "upstream": "psf/black",
+      "buggy": "65ea568e3301951f26e0e3b98f6d5dc80132e917",
+      "fixed": "c7495b9aa098ef7a358fc74556359d21c6a4ba11",
+      "selectors": [
+        "tests/test_black.py::BlackTestCase::test_beginning_backslash"
+      ]
+    },
+    {
+      "id": "black-05",
+      "project": "black",
+      "upstream": "psf/black",
+      "buggy": "1bbb01b854d168d76ebe4bf78961c2152ae075d9",
+      "fixed": "9394de150ebf0adc426523f46dc08e8b2b2b0b63",
+      "selectors": [
+        "tests/test_black.py::BlackTestCase::test_function_trailing_comma"
+      ]
+    },
+    {
+      "id": "tqdm-01",
+      "project": "tqdm",
+      "upstream": "tqdm/tqdm",
+      "buggy": "8cc777fe8401a05d07f2c97e65d15e4460feab88",
+      "fixed": "c0dcf39b046d1b4ff6de14ac99ad9a1b10487512",
+      "selectors": [
+        "tqdm/tests/tests_contrib.py::test_enumerate"
+      ]
+    },
+    {
+      "id": "tqdm-02",
+      "project": "tqdm",
+      "upstream": "tqdm/tqdm",
+      "buggy": "bef86db56654d271838b145ad77f7040a73a7b4d",
+      "fixed": "127af5caf19e7d29c346f5ca8a9c7ef3004b664b",
+      "selectors": [
+        "tqdm/tests/tests_tqdm.py::test_format_meter"
+      ]
+    },
+    {
+      "id": "tqdm-03",
+      "project": "tqdm",
+      "upstream": "tqdm/tqdm",
+      "buggy": "c2599e3cd6087429f48bae34347ec5d2473c8392",
+      "fixed": "73962a47026dd980ac0758820efc9c41cbf938e0",
+      "selectors": [
+        "tqdm/tests/tests_tqdm.py::test_bool"
+      ]
+    },
+    {
+      "id": "tqdm-04",
+      "project": "tqdm",
+      "upstream": "tqdm/tqdm",
+      "buggy": "03b347646492131d889871939b40457d29147216",
+      "fixed": "964dee631d0ed30e2f799b42fc58ba5e73795a08",
+      "selectors": [
+        "tqdm/tests/tests_tqdm.py::test_nototal"
+      ]
+    },
+    {
+      "id": "tqdm-05",
+      "project": "tqdm",
+      "upstream": "tqdm/tqdm",
+      "buggy": "19b08ab34fdbfa0275bc5cb2430436c724c7e759",
+      "fixed": "4f340697af69b71850aad496387c9c5aa1904136",
+      "selectors": [
+        "tqdm/tests/tests_tqdm.py::test_bool"
+      ]
+    },
+    {
+      "id": "pysnooper-01",
+      "project": "PySnooper",
+      "upstream": "cool-RR/PySnooper",
+      "buggy": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+      "fixed": "56f22f8ffe1c6b2be4d2cf3ad1987fdb66113da2",
+      "selectors": [
+        "tests/test_chinese.py::test_chinese"
+      ]
+    },
+    {
+      "id": "pysnooper-02",
+      "project": "PySnooper",
+      "upstream": "cool-RR/PySnooper",
+      "buggy": "e21a31162f4c54be693d8ca8260e42393b39abd3",
+      "fixed": "814abc34a098c1b98cb327105ac396f985d2413e",
+      "selectors": [
+        "tests/test_pysnooper.py::test_custom_repr_single"
+      ]
+    },
+    {
+      "id": "pysnooper-03",
+      "project": "PySnooper",
+      "upstream": "cool-RR/PySnooper",
+      "buggy": "6e3d797be3fa0a746fb5b1b7c7fea78eb926c208",
+      "fixed": "15555ed760000b049aff8fecc79d29339c1224c3",
+      "selectors": [
+        "tests/test_pysnooper.py::test_file_output"
+      ]
+    },
+    {
+      "id": "cookiecutter-01",
+      "project": "cookiecutter",
+      "upstream": "cookiecutter/cookiecutter",
+      "buggy": "c15633745df6abdb24e02746b82aadb20b8cdf8c",
+      "fixed": "7f6804c4953a18386809f11faf4d86898570debc",
+      "selectors": [
+        "tests/test_generate_context.py::test_generate_context_decodes_non_ascii_chars"
+      ]
+    },
+    {
+      "id": "cookiecutter-03",
+      "project": "cookiecutter",
+      "upstream": "cookiecutter/cookiecutter",
+      "buggy": "5c282f020a8db7e5e7c4e7b51b010556ca31fb7f",
+      "fixed": "7129d474206761a6156925db78eee4b62a0e3944",
+      "selectors": [
+        "tests/test_read_user_choice.py::test_click_invocation"
+      ]
+    }
+  ],
+  "dependencies": {
+    "3.8.10": [
+      "wheels/pytest-8.3.5-py3-none-any.whl",
+      "wheels/iniconfig-2.1.0-py3-none-any.whl",
+      "wheels/packaging-24.2-py3-none-any.whl",
+      "wheels/pluggy-1.5.0-py3-none-any.whl",
+      "wheels/exceptiongroup-1.2.2-py3-none-any.whl",
+      "wheels/tomli-2.2.1-py3-none-any.whl",
+      "wheels/typing_extensions-4.12.2-py3-none-any.whl",
+      "wheels/colorama-0.4.6-py2.py3-none-any.whl",
+      "wheels/click-7.1.2-py2.py3-none-any.whl",
+      "wheels/appdirs-1.4.4-py2.py3-none-any.whl",
+      "wheels/attrs-23.2.0-py3-none-any.whl",
+      "wheels/pathspec-0.8.1-py2.py3-none-any.whl",
+      "wheels/toml-0.10.2-py2.py3-none-any.whl",
+      "wheels/regex-2024.11.6-cp38-cp38-win_amd64.whl",
+      "wheels/typed_ast-1.5.5-cp38-cp38-win_amd64.whl",
+      "wheels/more_itertools-8.14.0-py3-none-any.whl",
+      "wheels/nose-1.3.7-py3-none-any.whl",
+      "wheels/decorator-5.1.1-py3-none-any.whl",
+      "wheels/six-1.16.0-py2.py3-none-any.whl",
+      "wheels/coverage-7.6.1-cp38-cp38-win_amd64.whl",
+      "wheels/setuptools-68.2.2-py3-none-any.whl",
+      "wheels/binaryornot-0.4.4-py2.py3-none-any.whl",
+      "wheels/chardet-5.2.0-py3-none-any.whl",
+      "wheels/Jinja2-3.0.3-py3-none-any.whl",
+      "wheels/MarkupSafe-2.1.5-cp38-cp38-win_amd64.whl",
+      "wheels/arrow-1.3.0-py3-none-any.whl",
+      "wheels/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "wheels/PyYAML-6.0.2-cp38-cp38-win_amd64.whl",
+      "wheels/requests-2.32.3-py3-none-any.whl",
+      "wheels/urllib3-2.2.3-py3-none-any.whl",
+      "wheels/idna-3.10-py3-none-any.whl",
+      "wheels/certifi-2024.8.30-py3-none-any.whl",
+      "wheels/charset_normalizer-3.4.0-py3-none-any.whl",
+      "wheels/poyo-0.5.0-py2.py3-none-any.whl",
+      "wheels/whichcraft-0.6.1-py2.py3-none-any.whl",
+      "wheels/jinja2_time-0.2.0-py2.py3-none-any.whl",
+      "wheels/pytest_mock-3.14.0-py3-none-any.whl",
+      "wheels/mypy_extensions-1.0.0-py3-none-any.whl",
+      "wheels/future-1.0.0-py3-none-any.whl",
+      "wheels/python_toolbox-1.3.2-py2.py3-none-any.whl"
+    ],
+    "3.9.13": [
+      "wheels/pytest-8.3.5-py3-none-any.whl",
+      "wheels/iniconfig-2.1.0-py3-none-any.whl",
+      "wheels/packaging-24.2-py3-none-any.whl",
+      "wheels/pluggy-1.5.0-py3-none-any.whl",
+      "wheels/exceptiongroup-1.2.2-py3-none-any.whl",
+      "wheels/tomli-2.2.1-py3-none-any.whl",
+      "wheels/typing_extensions-4.12.2-py3-none-any.whl",
+      "wheels/colorama-0.4.6-py2.py3-none-any.whl",
+      "wheels/click-7.1.2-py2.py3-none-any.whl",
+      "wheels/appdirs-1.4.4-py2.py3-none-any.whl",
+      "wheels/attrs-23.2.0-py3-none-any.whl",
+      "wheels/pathspec-0.8.1-py2.py3-none-any.whl",
+      "wheels/toml-0.10.2-py2.py3-none-any.whl",
+      "wheels/regex-2024.11.6-cp39-cp39-win_amd64.whl",
+      "wheels/typed_ast-1.5.5-cp39-cp39-win_amd64.whl",
+      "wheels/more_itertools-8.14.0-py3-none-any.whl",
+      "wheels/nose-1.3.7-py3-none-any.whl",
+      "wheels/decorator-5.1.1-py3-none-any.whl",
+      "wheels/six-1.16.0-py2.py3-none-any.whl",
+      "wheels/coverage-7.6.1-cp39-cp39-win_amd64.whl",
+      "wheels/setuptools-68.2.2-py3-none-any.whl",
+      "wheels/binaryornot-0.4.4-py2.py3-none-any.whl",
+      "wheels/chardet-5.2.0-py3-none-any.whl",
+      "wheels/Jinja2-3.0.3-py3-none-any.whl",
+      "wheels/MarkupSafe-2.1.5-cp39-cp39-win_amd64.whl",
+      "wheels/arrow-1.3.0-py3-none-any.whl",
+      "wheels/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "wheels/PyYAML-6.0.2-cp39-cp39-win_amd64.whl",
+      "wheels/requests-2.32.3-py3-none-any.whl",
+      "wheels/urllib3-2.2.3-py3-none-any.whl",
+      "wheels/idna-3.10-py3-none-any.whl",
+      "wheels/certifi-2024.8.30-py3-none-any.whl",
+      "wheels/charset_normalizer-3.4.0-py3-none-any.whl",
+      "wheels/poyo-0.5.0-py2.py3-none-any.whl",
+      "wheels/whichcraft-0.6.1-py2.py3-none-any.whl",
+      "wheels/jinja2_time-0.2.0-py2.py3-none-any.whl",
+      "wheels/pytest_mock-3.14.0-py3-none-any.whl",
+      "wheels/mypy_extensions-1.0.0-py3-none-any.whl",
+      "wheels/future-1.0.0-py3-none-any.whl",
+      "wheels/python_toolbox-1.3.2-py2.py3-none-any.whl"
+    ],
+    "3.10.11": [
+      "wheels/pytest-8.3.5-py3-none-any.whl",
+      "wheels/iniconfig-2.1.0-py3-none-any.whl",
+      "wheels/packaging-24.2-py3-none-any.whl",
+      "wheels/pluggy-1.5.0-py3-none-any.whl",
+      "wheels/exceptiongroup-1.2.2-py3-none-any.whl",
+      "wheels/tomli-2.2.1-py3-none-any.whl",
+      "wheels/typing_extensions-4.12.2-py3-none-any.whl",
+      "wheels/colorama-0.4.6-py2.py3-none-any.whl",
+      "wheels/click-7.1.2-py2.py3-none-any.whl",
+      "wheels/appdirs-1.4.4-py2.py3-none-any.whl",
+      "wheels/attrs-23.2.0-py3-none-any.whl",
+      "wheels/pathspec-0.8.1-py2.py3-none-any.whl",
+      "wheels/toml-0.10.2-py2.py3-none-any.whl",
+      "wheels/regex-2024.11.6-cp310-cp310-win_amd64.whl",
+      "wheels/typed_ast-1.5.5-cp310-cp310-win_amd64.whl",
+      "wheels/more_itertools-8.14.0-py3-none-any.whl",
+      "wheels/nose-1.3.7-py3-none-any.whl",
+      "wheels/decorator-5.1.1-py3-none-any.whl",
+      "wheels/six-1.16.0-py2.py3-none-any.whl",
+      "wheels/coverage-7.6.1-cp310-cp310-win_amd64.whl",
+      "wheels/setuptools-68.2.2-py3-none-any.whl",
+      "wheels/binaryornot-0.4.4-py2.py3-none-any.whl",
+      "wheels/chardet-5.2.0-py3-none-any.whl",
+      "wheels/Jinja2-3.0.3-py3-none-any.whl",
+      "wheels/MarkupSafe-2.1.5-cp310-cp310-win_amd64.whl",
+      "wheels/arrow-1.3.0-py3-none-any.whl",
+      "wheels/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "wheels/PyYAML-6.0.2-cp310-cp310-win_amd64.whl",
+      "wheels/requests-2.32.3-py3-none-any.whl",
+      "wheels/urllib3-2.2.3-py3-none-any.whl",
+      "wheels/idna-3.10-py3-none-any.whl",
+      "wheels/certifi-2024.8.30-py3-none-any.whl",
+      "wheels/charset_normalizer-3.4.0-py3-none-any.whl",
+      "wheels/poyo-0.5.0-py2.py3-none-any.whl",
+      "wheels/whichcraft-0.6.1-py2.py3-none-any.whl",
+      "wheels/jinja2_time-0.2.0-py2.py3-none-any.whl",
+      "wheels/pytest_mock-3.14.0-py3-none-any.whl",
+      "wheels/mypy_extensions-1.0.0-py3-none-any.whl",
+      "wheels/future-1.0.0-py3-none-any.whl",
+      "wheels/python_toolbox-1.3.2-py2.py3-none-any.whl"
+    ],
+    "3.11.9": [
+      "wheels/pytest-8.3.5-py3-none-any.whl",
+      "wheels/iniconfig-2.1.0-py3-none-any.whl",
+      "wheels/packaging-24.2-py3-none-any.whl",
+      "wheels/pluggy-1.5.0-py3-none-any.whl",
+      "wheels/exceptiongroup-1.2.2-py3-none-any.whl",
+      "wheels/tomli-2.2.1-py3-none-any.whl",
+      "wheels/typing_extensions-4.12.2-py3-none-any.whl",
+      "wheels/colorama-0.4.6-py2.py3-none-any.whl",
+      "wheels/click-7.1.2-py2.py3-none-any.whl",
+      "wheels/appdirs-1.4.4-py2.py3-none-any.whl",
+      "wheels/attrs-23.2.0-py3-none-any.whl",
+      "wheels/pathspec-0.8.1-py2.py3-none-any.whl",
+      "wheels/toml-0.10.2-py2.py3-none-any.whl",
+      "wheels/regex-2024.11.6-cp311-cp311-win_amd64.whl",
+      "wheels/typed_ast-1.5.5-cp311-cp311-win_amd64.whl",
+      "wheels/more_itertools-8.14.0-py3-none-any.whl",
+      "wheels/nose-1.3.7-py3-none-any.whl",
+      "wheels/decorator-5.1.1-py3-none-any.whl",
+      "wheels/six-1.16.0-py2.py3-none-any.whl",
+      "wheels/coverage-7.6.1-cp311-cp311-win_amd64.whl",
+      "wheels/setuptools-68.2.2-py3-none-any.whl",
+      "wheels/binaryornot-0.4.4-py2.py3-none-any.whl",
+      "wheels/chardet-5.2.0-py3-none-any.whl",
+      "wheels/Jinja2-3.0.3-py3-none-any.whl",
+      "wheels/MarkupSafe-2.1.5-cp311-cp311-win_amd64.whl",
+      "wheels/arrow-1.3.0-py3-none-any.whl",
+      "wheels/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "wheels/PyYAML-6.0.2-cp311-cp311-win_amd64.whl",
+      "wheels/requests-2.32.3-py3-none-any.whl",
+      "wheels/urllib3-2.2.3-py3-none-any.whl",
+      "wheels/idna-3.10-py3-none-any.whl",
+      "wheels/certifi-2024.8.30-py3-none-any.whl",
+      "wheels/charset_normalizer-3.4.0-py3-none-any.whl",
+      "wheels/poyo-0.5.0-py2.py3-none-any.whl",
+      "wheels/whichcraft-0.6.1-py2.py3-none-any.whl",
+      "wheels/jinja2_time-0.2.0-py2.py3-none-any.whl",
+      "wheels/pytest_mock-3.14.0-py3-none-any.whl",
+      "wheels/mypy_extensions-1.0.0-py3-none-any.whl",
+      "wheels/future-1.0.0-py3-none-any.whl",
+      "wheels/python_toolbox-1.3.2-py2.py3-none-any.whl"
+    ]
+  },
+  "inventory": [
+    {
+      "path": "benchmark.zip",
+      "url": "https://codeload.github.com/soarsmu/BugsInPy/zip/11c5f1eea954a42132cfd06bf257766a7963e0fd",
+      "sha256": "88bc8fbaa2f347e318c5c585f89ec844ca27f7dd6761c3e66d63f4261a08fad1"
+    },
+    {
+      "path": "python-3.8.10.zip",
+      "url": "https://www.python.org/ftp/python/3.8.10/python-3.8.10-embed-amd64.zip",
+      "sha256": "abbe314e9b41603dde0a823b76f5bbbe17b3de3e5ac4ef06b759da5466711271"
+    },
+    {
+      "path": "python-3.9.13.zip",
+      "url": "https://www.python.org/ftp/python/3.9.13/python-3.9.13-embed-amd64.zip",
+      "sha256": "938a1f3b80d580320836260612084d74ce094a261e36f9ff3ac7b9463df5f5e4"
+    },
+    {
+      "path": "python-3.10.11.zip",
+      "url": "https://www.python.org/ftp/python/3.10.11/python-3.10.11-embed-amd64.zip",
+      "sha256": "608619f8619075629c9c69f361352a0da6ed7e62f83a0e19c63e0ea32eb7629d"
+    },
+    {
+      "path": "python-3.11.9.zip",
+      "url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip",
+      "sha256": "009d6bf7e3b2ddca3d784fa09f90fe54336d5b60f0e0f305c37f400bf83cfd3b"
+    },
+    {
+      "path": "projects/black-c8ca6b2b9ff3510bee12129824cebfc2fc51e5b2.zip",
+      "url": "https://codeload.github.com/psf/black/zip/c8ca6b2b9ff3510bee12129824cebfc2fc51e5b2",
+      "sha256": "6ab30cee4199af00b12fa1a612e86791e021e4d20fb356d394286db79b488bc4"
+    },
+    {
+      "path": "projects/black-892eddacd215d685e136686b7f629ade70adca83.zip",
+      "url": "https://codeload.github.com/psf/black/zip/892eddacd215d685e136686b7f629ade70adca83",
+      "sha256": "9c8225f8e87cf2835dfade7179fd0fa065513fd52bae40d4aa396ff1cabd6e7f"
+    },
+    {
+      "path": "projects/black-8126b4f6a9342290de4655e6a8a78cd288ce7daa.zip",
+      "url": "https://codeload.github.com/psf/black/zip/8126b4f6a9342290de4655e6a8a78cd288ce7daa",
+      "sha256": "e045d58dcd28d88616b7581fe9443ee527621a88c3536f0d62ac6db1d4438650"
+    },
+    {
+      "path": "projects/black-7a14a37981862ef418f3cdb4a7e2375856f97529.zip",
+      "url": "https://codeload.github.com/psf/black/zip/7a14a37981862ef418f3cdb4a7e2375856f97529",
+      "sha256": "df90bc2c8732ba2804e9ffbb57c410fdfe04147d3587ba0ae57b9d3c03bde7e2"
+    },
+    {
+      "path": "projects/black-65ea568e3301951f26e0e3b98f6d5dc80132e917.zip",
+      "url": "https://codeload.github.com/psf/black/zip/65ea568e3301951f26e0e3b98f6d5dc80132e917",
+      "sha256": "fb63076101f43b8e4f8c41983ddd6a22aacf3fd0c229950a0206d48b826ac348"
+    },
+    {
+      "path": "projects/black-c7495b9aa098ef7a358fc74556359d21c6a4ba11.zip",
+      "url": "https://codeload.github.com/psf/black/zip/c7495b9aa098ef7a358fc74556359d21c6a4ba11",
+      "sha256": "7eea260c6ce0ef19e3793fb32c94ad2ac206aa176b546c02cf28304a4d51437f"
+    },
+    {
+      "path": "projects/black-1bbb01b854d168d76ebe4bf78961c2152ae075d9.zip",
+      "url": "https://codeload.github.com/psf/black/zip/1bbb01b854d168d76ebe4bf78961c2152ae075d9",
+      "sha256": "a73eadc066a3696e80cbc58698904bf62d750cd359b89dac33bcf064d58b86e6"
+    },
+    {
+      "path": "projects/black-9394de150ebf0adc426523f46dc08e8b2b2b0b63.zip",
+      "url": "https://codeload.github.com/psf/black/zip/9394de150ebf0adc426523f46dc08e8b2b2b0b63",
+      "sha256": "db45769959ac3da1732cd38472e6de832e731382c8444e08ef981d093eb70abf"
+    },
+    {
+      "path": "projects/tqdm-8cc777fe8401a05d07f2c97e65d15e4460feab88.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/8cc777fe8401a05d07f2c97e65d15e4460feab88",
+      "sha256": "30c28a75ef073fa88bc71e1bdcb2212b78164bf5d96df8164704992f57279ce2"
+    },
+    {
+      "path": "projects/tqdm-c0dcf39b046d1b4ff6de14ac99ad9a1b10487512.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/c0dcf39b046d1b4ff6de14ac99ad9a1b10487512",
+      "sha256": "1f78a998c88d09d5e14c4e6040028d473fabec446feca9fcbc2604d7bf722156"
+    },
+    {
+      "path": "projects/tqdm-bef86db56654d271838b145ad77f7040a73a7b4d.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/bef86db56654d271838b145ad77f7040a73a7b4d",
+      "sha256": "caff934c9bb1749de41af8d41ae591292e94af5e4b027800001884ffda42df8f"
+    },
+    {
+      "path": "projects/tqdm-127af5caf19e7d29c346f5ca8a9c7ef3004b664b.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/127af5caf19e7d29c346f5ca8a9c7ef3004b664b",
+      "sha256": "efa4e9d6c4d313d99983728ac0a58534b30e7d6131661c33cb8d5df851adf793"
+    },
+    {
+      "path": "projects/tqdm-c2599e3cd6087429f48bae34347ec5d2473c8392.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/c2599e3cd6087429f48bae34347ec5d2473c8392",
+      "sha256": "3f64176c44689f835f81367ec0e0c7749c7b9484704e98805b8ce122e14bcc81"
+    },
+    {
+      "path": "projects/tqdm-73962a47026dd980ac0758820efc9c41cbf938e0.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/73962a47026dd980ac0758820efc9c41cbf938e0",
+      "sha256": "c4be7c83d2b4c9a88a0a48b0277696625a5adf419578bf52ef3fd145fdf2d3ae"
+    },
+    {
+      "path": "projects/tqdm-03b347646492131d889871939b40457d29147216.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/03b347646492131d889871939b40457d29147216",
+      "sha256": "6aa48799b0b3aa77719789c667cac541f00daf97b480c60ce472268e908a94e5"
+    },
+    {
+      "path": "projects/tqdm-964dee631d0ed30e2f799b42fc58ba5e73795a08.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/964dee631d0ed30e2f799b42fc58ba5e73795a08",
+      "sha256": "1e9b04f78bf1738f6af71632dd47aa359ae9b835111a45fdca40b270846e31f0"
+    },
+    {
+      "path": "projects/tqdm-19b08ab34fdbfa0275bc5cb2430436c724c7e759.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/19b08ab34fdbfa0275bc5cb2430436c724c7e759",
+      "sha256": "db6c03279fa3a2611f77a8a7410d8c8ae2ae6b6653f1e11975b544c83fe23e8a"
+    },
+    {
+      "path": "projects/tqdm-4f340697af69b71850aad496387c9c5aa1904136.zip",
+      "url": "https://codeload.github.com/tqdm/tqdm/zip/4f340697af69b71850aad496387c9c5aa1904136",
+      "sha256": "a22dcf13ff050d792643eef39fa99c1ff96c2d11c403d6000a0e3eb59e5e5a4b"
+    },
+    {
+      "path": "projects/PySnooper-e21a31162f4c54be693d8ca8260e42393b39abd3.zip",
+      "url": "https://codeload.github.com/cool-RR/PySnooper/zip/e21a31162f4c54be693d8ca8260e42393b39abd3",
+      "sha256": "8a3f50848337e1d456563fce2f9252e14be0b53101a4e786423b6e139b9b4fb7"
+    },
+    {
+      "path": "projects/PySnooper-56f22f8ffe1c6b2be4d2cf3ad1987fdb66113da2.zip",
+      "url": "https://codeload.github.com/cool-RR/PySnooper/zip/56f22f8ffe1c6b2be4d2cf3ad1987fdb66113da2",
+      "sha256": "df3a7d982404e67f18356c3ca33c80b06b9976e1ea8260e35197a2b03dbe383c"
+    },
+    {
+      "path": "projects/PySnooper-814abc34a098c1b98cb327105ac396f985d2413e.zip",
+      "url": "https://codeload.github.com/cool-RR/PySnooper/zip/814abc34a098c1b98cb327105ac396f985d2413e",
+      "sha256": "f06bdc0f155b8f3a037cf9abe920f8b02c64fe7c4fe5238eaec0ce3c48df3064"
+    },
+    {
+      "path": "projects/PySnooper-6e3d797be3fa0a746fb5b1b7c7fea78eb926c208.zip",
+      "url": "https://codeload.github.com/cool-RR/PySnooper/zip/6e3d797be3fa0a746fb5b1b7c7fea78eb926c208",
+      "sha256": "14d47558c98530126e8362356a005282dbf41d97ba130d7405b0995f44549ec1"
+    },
+    {
+      "path": "projects/PySnooper-15555ed760000b049aff8fecc79d29339c1224c3.zip",
+      "url": "https://codeload.github.com/cool-RR/PySnooper/zip/15555ed760000b049aff8fecc79d29339c1224c3",
+      "sha256": "0194d03bb6ffed0eef4410619d82f0280e7046bdf6e638e618f9c0e6ae3d0f05"
+    },
+    {
+      "path": "projects/cookiecutter-c15633745df6abdb24e02746b82aadb20b8cdf8c.zip",
+      "url": "https://codeload.github.com/cookiecutter/cookiecutter/zip/c15633745df6abdb24e02746b82aadb20b8cdf8c",
+      "sha256": "cd5b1ac76dacd8f03ec568df5ad7cb993dbaa40d504f7150fe5541baea459ac4"
+    },
+    {
+      "path": "projects/cookiecutter-7f6804c4953a18386809f11faf4d86898570debc.zip",
+      "url": "https://codeload.github.com/cookiecutter/cookiecutter/zip/7f6804c4953a18386809f11faf4d86898570debc",
+      "sha256": "1bdde573cef7cf2020c3617e4d465f793de6433f754d8c25a3c6fc8078c7ca28"
+    },
+    {
+      "path": "projects/cookiecutter-5c282f020a8db7e5e7c4e7b51b010556ca31fb7f.zip",
+      "url": "https://codeload.github.com/cookiecutter/cookiecutter/zip/5c282f020a8db7e5e7c4e7b51b010556ca31fb7f",
+      "sha256": "10734bf7dc65c35648f6138d7401c736f95aa4142e4879b7ab3d45ee265b86df"
+    },
+    {
+      "path": "projects/cookiecutter-7129d474206761a6156925db78eee4b62a0e3944.zip",
+      "url": "https://codeload.github.com/cookiecutter/cookiecutter/zip/7129d474206761a6156925db78eee4b62a0e3944",
+      "sha256": "bb48f92254b0f8f6868dc7f7020b80f62c8f37fa03b535edc18d05d7459f22fd"
+    },
+    {
+      "path": "wheels/pytest-8.3.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/30/3d/64ad57c803f1fa1e963a7946b6e0fea4a70df53c1a7fed304586539c2bac/pytest-8.3.5-py3-none-any.whl",
+      "sha256": "c69214aa47deac29fad6c2a4f590b9c4a9fdb16a403176fe154b79c0b4d4d820"
+    },
+    {
+      "path": "wheels/iniconfig-2.1.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2c/e1/e6716421ea10d38022b952c159d5161ca1193197fb744506875fbb87ea7b/iniconfig-2.1.0-py3-none-any.whl",
+      "sha256": "9deba5723312380e77435581c6bf4935c94cbfab9b1ed33ef8d238ea168eb760"
+    },
+    {
+      "path": "wheels/packaging-24.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl",
+      "sha256": "09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759"
+    },
+    {
+      "path": "wheels/pluggy-1.5.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/88/5f/e351af9a41f866ac3f1fac4ca0613908d9a41741cfcf2228f4ad853b697d/pluggy-1.5.0-py3-none-any.whl",
+      "sha256": "44e1ad92c8ca002de6377e165f3e0f1be63266ab4d554740532335b9d75ea669"
+    },
+    {
+      "path": "wheels/exceptiongroup-1.2.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/02/cc/b7e31358aac6ed1ef2bb790a9746ac2c69bcb3c8588b41616914eb106eaf/exceptiongroup-1.2.2-py3-none-any.whl",
+      "sha256": "3111b9d131c238bec2f8f516e123e14ba243563fb135d3fe885990585aa7795b"
+    },
+    {
+      "path": "wheels/tomli-2.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6e/c2/61d3e0f47e2b74ef40a68b9e6ad5984f6241a942f7cd3bbfbdbd03861ea9/tomli-2.2.1-py3-none-any.whl",
+      "sha256": "cb55c73c5f4408779d0cf3eef9f762b9c9f147a77de7b258bef0a5628adc85cc"
+    },
+    {
+      "path": "wheels/typing_extensions-4.12.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/26/9f/ad63fc0248c5379346306f8668cda6e2e2e9c95e01216d2b8ffd9ff037d0/typing_extensions-4.12.2-py3-none-any.whl",
+      "sha256": "04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d"
+    },
+    {
+      "path": "wheels/colorama-0.4.6-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+    },
+    {
+      "path": "wheels/click-7.1.2-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d2/3d/fa76db83bf75c4f8d338c2fd15c8d33fdd7ad23a9b5e57eb6c5de26b430e/click-7.1.2-py2.py3-none-any.whl",
+      "sha256": "dacca89f4bfadd5de3d7489b7c8a566eee0d3676333fbb50030263894c38c0dc"
+    },
+    {
+      "path": "wheels/appdirs-1.4.4-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/3b/00/2344469e2084fb287c2e0b57b72910309874c3245463acd6cf5e3db69324/appdirs-1.4.4-py2.py3-none-any.whl",
+      "sha256": "a841dacd6b99318a741b166adb07e19ee71a274450e68237b4650ca1055ab128"
+    },
+    {
+      "path": "wheels/attrs-23.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e0/44/827b2a91a5816512fcaf3cc4ebc465ccd5d598c45cefa6703fcf4a79018f/attrs-23.2.0-py3-none-any.whl",
+      "sha256": "99b87a485a5820b23b879f04c2305b44b951b502fd64be915879d77a7e8fc6f1"
+    },
+    {
+      "path": "wheels/pathspec-0.8.1-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/29/29/a465741a3d97ea3c17d21eaad4c64205428bde56742360876c4391f930d4/pathspec-0.8.1-py2.py3-none-any.whl",
+      "sha256": "aa0cb481c4041bf52ffa7b0d8fa6cd3e88a2ca4879c533c9153882ee2556790d"
+    },
+    {
+      "path": "wheels/toml-0.10.2-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/44/6f/7120676b6d73228c96e17f1f794d8ab046fc910d781c8d151120c3f1569e/toml-0.10.2-py2.py3-none-any.whl",
+      "sha256": "806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b"
+    },
+    {
+      "path": "wheels/regex-2024.11.6-cp38-cp38-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/cf/69/c39e16320400842eb4358c982ef5fc680800866f35ebfd4dd38a22967ce0/regex-2024.11.6-cp38-cp38-win_amd64.whl",
+      "sha256": "bb8f74f2f10dbf13a0be8de623ba4f9491faf58c24064f32b65679b021ed0001"
+    },
+    {
+      "path": "wheels/regex-2024.11.6-cp39-cp39-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/dc/7b/e59b7f7c91ae110d154370c24133f947262525b5d6406df65f23422acc17/regex-2024.11.6-cp39-cp39-win_amd64.whl",
+      "sha256": "b2837718570f95dd41675328e111345f9b7095d821bac435aac173ac80b19983"
+    },
+    {
+      "path": "wheels/regex-2024.11.6-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/42/7e/5f1b92c8468290c465fd50c5318da64319133231415a8aa6ea5ab995a815/regex-2024.11.6-cp310-cp310-win_amd64.whl",
+      "sha256": "5071b2093e793357c9d8b2929dfc13ac5f0a6c650559503bb81189d0a3814519"
+    },
+    {
+      "path": "wheels/regex-2024.11.6-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/80/32/763a6cc01d21fb3819227a1cc3f60fd251c13c37c27a73b8ff4315433a8e/regex-2024.11.6-cp311-cp311-win_amd64.whl",
+      "sha256": "02e28184be537f0e75c1f9b2f8847dc51e08e6e171c6bde130b2687e0c33cf60"
+    },
+    {
+      "path": "wheels/typed_ast-1.5.5-cp38-cp38-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/12/1e/19f53aad3984e351e6730e4265fde4b949a66c451e10828fdbc4dfb050f1/typed_ast-1.5.5-cp38-cp38-win_amd64.whl",
+      "sha256": "7f58fabdde8dcbe764cef5e1a7fcb440f2463c1bbbec1cf2a86ca7bc1f95184b"
+    },
+    {
+      "path": "wheels/typed_ast-1.5.5-cp39-cp39-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/30/bd/c815051404c4293265634d9d3e292f04fcf681d0502a9484c38b8f224d04/typed_ast-1.5.5-cp39-cp39-win_amd64.whl",
+      "sha256": "335f22ccb244da2b5c296e6f96b06ee9bed46526db0de38d2f0e5a6597b81155"
+    },
+    {
+      "path": "wheels/typed_ast-1.5.5-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/43/17/4bdece9795da6f3345c4da5667ac64bc25863617f19c28d81f350f515be6/typed_ast-1.5.5-cp310-cp310-win_amd64.whl",
+      "sha256": "e1a976ed4cc2d71bb073e1b2a250892a6e968ff02aa14c1f40eba4f365ffec02"
+    },
+    {
+      "path": "wheels/typed_ast-1.5.5-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/90/83/f28d2c912cd010a09b3677ac69d23181045eb17e358914ab739b7fdee530/typed_ast-1.5.5-cp311-cp311-win_amd64.whl",
+      "sha256": "83509f9324011c9a39faaef0922c6f720f9623afe3fe220b6d0b15638247206b"
+    },
+    {
+      "path": "wheels/more_itertools-8.14.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0b/ff/1ad78678bee731ae5414ea5e97396b3f91de32186028daa614d322ac5a8b/more_itertools-8.14.0-py3-none-any.whl",
+      "sha256": "1bc4f91ee5b1b31ac7ceacc17c09befe6a40a503907baf9c839c229b5095cfd2"
+    },
+    {
+      "path": "wheels/nose-1.3.7-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/15/d8/dd071918c040f50fa1cf80da16423af51ff8ce4a0f2399b7bf8de45ac3d9/nose-1.3.7-py3-none-any.whl",
+      "sha256": "9ff7c6cc443f8c51994b34a667bbcf45afd6d945be7477b52e97516fd17c53ac"
+    },
+    {
+      "path": "wheels/decorator-5.1.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d5/50/83c593b07763e1161326b3b8c6686f0f4b0f24d5526546bee538c89837d6/decorator-5.1.1-py3-none-any.whl",
+      "sha256": "b8c3f85900b9dc423225913c5aace94729fe1fa9763b38939a95226f02d37186"
+    },
+    {
+      "path": "wheels/six-1.16.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d9/5a/e7c31adbe875f2abbb91bd84cf2dc52d792b5a01506781dbcf25c91daf11/six-1.16.0-py2.py3-none-any.whl",
+      "sha256": "8abb2f1d86890a2dfb989f9a77cfcfd3e47c2a354b01111771326f8aa26e0254"
+    },
+    {
+      "path": "wheels/coverage-7.6.1-cp38-cp38-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/5c/1c/96cf86b70b69ea2b12924cdf7cabb8ad10e6130eab8d767a1099fbd2a44f/coverage-7.6.1-cp38-cp38-win_amd64.whl",
+      "sha256": "3f1156e3e8f2872197af3840d8ad307a9dd18e615dc64d9ee41696f287c57ad8"
+    },
+    {
+      "path": "wheels/coverage-7.6.1-cp39-cp39-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b8/d8/1b92e0b3adcf384e98770a00ca095da1b5f7b483e6563ae4eb5e935d24a1/coverage-7.6.1-cp39-cp39-win_amd64.whl",
+      "sha256": "06a737c882bd26d0d6ee7269b20b12f14a8704807a01056c80bb881a4b2ce6ca"
+    },
+    {
+      "path": "wheels/coverage-7.6.1-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/5a/25/af337cc7421eca1c187cc9c315f0a755d48e755d2853715bfe8c418a45fa/coverage-7.6.1-cp310-cp310-win_amd64.whl",
+      "sha256": "3115a95daa9bdba70aea750db7b96b37259a81a709223c8448fa97727d546fe0"
+    },
+    {
+      "path": "wheels/coverage-7.6.1-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/20/05/0d1ccbb52727ccdadaa3ff37e4d2dc1cd4d47f0c3df9eb58d9ec8508ca88/coverage-7.6.1-cp311-cp311-win_amd64.whl",
+      "sha256": "8ae539519c4c040c5ffd0632784e21b2f03fc1340752af711f33e5be83a9d6c6"
+    },
+    {
+      "path": "wheels/setuptools-68.2.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/bb/26/7945080113158354380a12ce26873dd6c1ebd88d47f5bc24e2c5bb38c16a/setuptools-68.2.2-py3-none-any.whl",
+      "sha256": "b454a35605876da60632df1a60f736524eb73cc47bbc9f3f1ef1b644de74fd2a"
+    },
+    {
+      "path": "wheels/binaryornot-0.4.4-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/24/7e/f7b6f453e6481d1e233540262ccbfcf89adcd43606f44a028d7f5fae5eb2/binaryornot-0.4.4-py2.py3-none-any.whl",
+      "sha256": "b8b71173c917bddcd2c16070412e369c3ed7f0528926f70cac18a6c97fd563e4"
+    },
+    {
+      "path": "wheels/chardet-5.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/38/6f/f5fbc992a329ee4e0f288c1fe0e2ad9485ed064cac731ed2fe47dcc38cbf/chardet-5.2.0-py3-none-any.whl",
+      "sha256": "e1cf59446890a00105fe7b7912492ea04b6e6f06d4b742b2c788469e34c82970"
+    },
+    {
+      "path": "wheels/Jinja2-3.0.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/20/9a/e5d9ec41927401e41aea8af6d16e78b5e612bca4699d417f646a9610a076/Jinja2-3.0.3-py3-none-any.whl",
+      "sha256": "077ce6014f7b40d03b47d1f1ca4b0fc8328a692bd284016f806ed0eaca390ad8"
+    },
+    {
+      "path": "wheels/MarkupSafe-2.1.5-cp38-cp38-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/92/21/357205f03514a49b293e214ac39de01fadd0970a6e05e4bf1ddd0ffd0881/MarkupSafe-2.1.5-cp38-cp38-win_amd64.whl",
+      "sha256": "619bc166c4f2de5caa5a633b8b7326fbe98e0ccbfacabd87268a2b15ff73a029"
+    },
+    {
+      "path": "wheels/MarkupSafe-2.1.5-cp39-cp39-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/f6/f8/4da07de16f10551ca1f640c92b5f316f9394088b183c6a57183df6de5ae4/MarkupSafe-2.1.5-cp39-cp39-win_amd64.whl",
+      "sha256": "fa173ec60341d6bb97a89f5ea19c85c5643c1e7dedebc22f5181eb73573142c5"
+    },
+    {
+      "path": "wheels/MarkupSafe-2.1.5-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/69/48/acbf292615c65f0604a0c6fc402ce6d8c991276e16c80c46a8f758fbd30c/MarkupSafe-2.1.5-cp310-cp310-win_amd64.whl",
+      "sha256": "bf50cd79a75d181c9181df03572cdce0fbb75cc353bc350712073108cba98de5"
+    },
+    {
+      "path": "wheels/MarkupSafe-2.1.5-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b7/a2/c78a06a9ec6d04b3445a949615c4c7ed86a0b2eb68e44e7541b9d57067cc/MarkupSafe-2.1.5-cp311-cp311-win_amd64.whl",
+      "sha256": "2b7c57a4dfc4f16f7142221afe5ba4e093e09e728ca65c51f5620c9aaeb9a617"
+    },
+    {
+      "path": "wheels/arrow-1.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f8/ed/e97229a566617f2ae958a6b13e7cc0f585470eac730a73e9e82c32a3cdd2/arrow-1.3.0-py3-none-any.whl",
+      "sha256": "c728b120ebc00eb84e01882a6f5e7927a53960aa990ce7dd2b10f39005a67f80"
+    },
+    {
+      "path": "wheels/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+    },
+    {
+      "path": "wheels/PyYAML-6.0.2-cp38-cp38-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/75/8a/ee831ad5fafa4431099aa4e078d4c8efd43cd5e48fbc774641d233b683a9/PyYAML-6.0.2-cp38-cp38-win_amd64.whl",
+      "sha256": "01179a4a8559ab5de078078f37e5c1a30d76bb88519906844fd7bdea1b7729ff"
+    },
+    {
+      "path": "wheels/PyYAML-6.0.2-cp39-cp39-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/19/87/5124b1c1f2412bb95c59ec481eaf936cd32f0fe2a7b16b97b81c4c017a6a/PyYAML-6.0.2-cp39-cp39-win_amd64.whl",
+      "sha256": "39693e1f8320ae4f43943590b49779ffb98acb81f788220ea932a6b6c51004d8"
+    },
+    {
+      "path": "wheels/PyYAML-6.0.2-cp310-cp310-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/b5/84/0fa4b06f6d6c958d207620fc60005e241ecedceee58931bb20138e1e5776/PyYAML-6.0.2-cp310-cp310-win_amd64.whl",
+      "sha256": "a4d3091415f010369ae4ed1fc6b79def9416358877534caf6a0fdd2146c87a3e"
+    },
+    {
+      "path": "wheels/PyYAML-6.0.2-cp311-cp311-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/ed/23/8da0bbe2ab9dcdd11f4f4557ccaf95c10b9811b13ecced089d43ce59c3c8/PyYAML-6.0.2-cp311-cp311-win_amd64.whl",
+      "sha256": "e10ce637b18caea04431ce14fabcf5c64a1c61ec9c56b071a4b7ca131ca52d44"
+    },
+    {
+      "path": "wheels/requests-2.32.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f9/9b/335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54/requests-2.32.3-py3-none-any.whl",
+      "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6"
+    },
+    {
+      "path": "wheels/urllib3-2.2.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ce/d9/5f4c13cecde62396b0d3fe530a50ccea91e7dfc1ccf0e09c228841bb5ba8/urllib3-2.2.3-py3-none-any.whl",
+      "sha256": "ca899ca043dcb1bafa3e262d73aa25c465bfb49e0bd9dd5d59f1d0acba2f8fac"
+    },
+    {
+      "path": "wheels/idna-3.10-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/76/c6/c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3/idna-3.10-py3-none-any.whl",
+      "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3"
+    },
+    {
+      "path": "wheels/certifi-2024.8.30-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/12/90/3c9ff0512038035f59d279fddeb79f5f1eccd8859f06d6163c58798b9487/certifi-2024.8.30-py3-none-any.whl",
+      "sha256": "922820b53db7a7257ffbda3f597266d435245903d80737e34f8a45ff3e3230d8"
+    },
+    {
+      "path": "wheels/charset_normalizer-3.4.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/bf/9b/08c0432272d77b04803958a4598a51e2a4b51c06640af8b8f0f908c18bf2/charset_normalizer-3.4.0-py3-none-any.whl",
+      "sha256": "fe9f97feb71aa9896b81973a7bbada8c49501dc73e58a10fcef6663af95e5079"
+    },
+    {
+      "path": "wheels/poyo-0.5.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/42/50/0b0820601bde2eda403f47b9a4a1f270098ed0dd4c00c443d883164bdccc/poyo-0.5.0-py2.py3-none-any.whl",
+      "sha256": "3e2ca8e33fdc3c411cd101ca395668395dd5dc7ac775b8e809e3def9f9fe041a"
+    },
+    {
+      "path": "wheels/whichcraft-0.6.1-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b5/a2/81887a0dae2e4d2adc70d9a3557fdda969f863ced51cd3c47b587d25bce5/whichcraft-0.6.1-py2.py3-none-any.whl",
+      "sha256": "deda9266fbb22b8c64fd3ee45c050d61139cd87419765f588e37c8d23e236dd9"
+    },
+    {
+      "path": "wheels/jinja2_time-0.2.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6a/a1/d44fa38306ffa34a7e1af09632b158e13ec89670ce491f8a15af3ebcb4e4/jinja2_time-0.2.0-py2.py3-none-any.whl",
+      "sha256": "d3eab6605e3ec8b7a0863df09cc1d23714908fa61aa6986a845c20ba488b4efa"
+    },
+    {
+      "path": "wheels/pytest_mock-3.14.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f2/3b/b26f90f74e2986a82df6e7ac7e319b8ea7ccece1caec9f8ab6104dc70603/pytest_mock-3.14.0-py3-none-any.whl",
+      "sha256": "0b72c38033392a5f4621342fe11e9219ac11ec9d375f8e2a0c164539e0d70f6f"
+    },
+    {
+      "path": "wheels/mypy_extensions-1.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/2a/e2/5d3f6ada4297caebe1a2add3b126fe800c96f56dbe5d1988a2cbe0b267aa/mypy_extensions-1.0.0-py3-none-any.whl",
+      "sha256": "4392f6c0eb8a5668a69e23d168ffa70f0be9ccfd32b5cc2d26a34ae5b844552d"
+    },
+    {
+      "path": "wheels/future-1.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/da/71/ae30dadffc90b9006d77af76b393cb9dfbfc9629f339fc1574a1c52e6806/future-1.0.0-py3-none-any.whl",
+      "sha256": "929292d34f5872e70396626ef385ec22355a1fae8ad29e1a734c3e43f9fbc216"
+    },
+    {
+      "path": "wheels/python_toolbox-1.3.2-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/11/fd/436891110b6dedcd4c4dad1e17d9275066ef47c3bd6fc02eff7a5a4baf5e/python_toolbox-1.3.2-py2.py3-none-any.whl",
+      "sha256": "0f8a0e461755222a9815f0097230341d0aefb16e42f8e56a3fdaae3e2260abdc"
+    }
+  ]
+}
