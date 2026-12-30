@@ -1,10 +1,10 @@
 __pycache__/
 *.py[cod]
 .venv/
-/data/
-/results/
-/sources/
-/live-work/
+/src/data/
+/src/results/
+/src/sources/
+/src/live-work/
 *.tex
 *.bib
 *.pdf
